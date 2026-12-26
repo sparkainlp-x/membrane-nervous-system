@@ -1,0 +1,30 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "affiliation": "Spark AI NLP, Fredericton, New Brunswick, Canada",
+      "name": "Brisson, Jean-Fran\u00e7ois",
+      "orcid": "0009-0000-9778-5374"
+    }
+  ],
+  "description": "<p>A soap bubble with a smart door: good help in, stranger out. Synthetic membrane nervous-system toy with preserved v0.1/v0.2 archives, protocols, results, and route-coverage amendments. Classical toy. Zero external replication so far. FAILs and negative results are kept in the repository.</p>",
+  "keywords": [
+    "synthetic",
+    "classical toy",
+    "negative results",
+    "reproducible",
+    "zero external replication"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/sparkainlp-x/membrane-nervous-system",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "title": "Membrane nervous system (classical toy, synthetic)",
+  "upload_type": "software",
+  "version": "0.1.0",
+  "license": "AGPL-3.0-only"
+}
